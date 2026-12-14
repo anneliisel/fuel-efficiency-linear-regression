@@ -1,6 +1,6 @@
 # Fuel Efficiency: Linear Regression from Scratch
-Anneliise Larson
-Texas Christian University
+Anneliise Larson  
+Texas Christian University  
 COSC 50523 – Deep Learning | Fall 2026
 
 Predicts a car's fuel efficiency (`mpg`) from its weight, horsepower and acceleration using the [Auto MPG dataset](https://github.com/mwaskom/seaborn-data/blob/master/mpg.csv) (392 cars after dropping missing values). Linear regression is implemented from scratch with gradient descent, without using a modeling library for the fitting itself.
